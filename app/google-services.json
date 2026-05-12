@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1086791793458",
+    "project_id": "nirapadbazar-cd346",
+    "storage_bucket": "nirapadbazar-cd346.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086791793458:android:3da2857a8eaa712ddeb52b",
+        "android_client_info": {
+          "package_name": "com.example.nirapodbazar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0FS_NB28tbGExUOAkrPq3Nx40ozbu0dk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
